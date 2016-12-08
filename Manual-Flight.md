@@ -1,3 +1,5 @@
+# Status: PENDING
+
 ### Requirements
 * DC sensor
 * Direct joystick controls
