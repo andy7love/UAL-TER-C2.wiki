@@ -1,5 +1,3 @@
-## Manual Flight
-
 ### Requirements
 * DC sensor
 * Direct joystick controls
