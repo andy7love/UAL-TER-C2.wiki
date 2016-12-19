@@ -10,10 +10,10 @@ Client ----------- C2 drone
     \ -----------  UV4L Camera
 ``````
 
-Where signaling server is in charge of NAT and ICE descriptions relay.
-Client is a browser.
-C2 drone has direct connection with client using WebRTC.
-And UV4L camera streaming service is also connected directly with client through WebRTC.
+* Signaling server is in charge of NAT and ICE descriptions relay.
+* Client is a browser.
+* C2 drone has direct connection with client using WebRTC.
+* UV4L camera streaming service is also connected directly with client through WebRTC.
 
 # Current solution
 
@@ -27,8 +27,8 @@ CommRelay ----- C2 drone
  Client ------- UV4L Camera
 ``````
 
-Where NAT server is like the signaling server but without ICE relay, just NAT.
-Client is a broswer without UDP direct connection capabilities, but full WebRTC capable.
-CommRelay running on client's localhost, running on node with full WebRTC and UDP/TCP connections capabilities.
-C2 drone has direct connections between CommRelay using UDP/TCP connections (no WebRTC).
-And UV4L camera streaming service is connected directly with client through WebRTC.
+* NAT server is like the signaling server but without ICE relay, just NAT.
+* Client is a broswer without UDP direct connection capabilities, but full WebRTC capable.
+* CommRelay running on client's localhost, running on node with full WebRTC and UDP/TCP connections capabilities.
+* C2 drone has direct connections between CommRelay using UDP/TCP connections (no WebRTC).
+* UV4L camera streaming service is connected directly with client through WebRTC.
