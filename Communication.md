@@ -29,6 +29,6 @@ CommRelay ----- C2 drone
 
 * NAT server is like the signaling server but without ICE relay, just NAT.
 * Client is a broswer without UDP direct connection capabilities, but full WebRTC capable.
-* CommRelay (webrtc-datachannel-relay) running on client's localhost, running on node with full WebRTC and UDP/TCP connections capabilities.
+* CommRelay (Communications Relay: *webrtc-datachannel-relay*) running on client's localhost, running on node with full WebRTC and UDP/TCP connections capabilities.
 * C2 drone has direct connections between CommRelay using UDP/TCP connections (no WebRTC).
 * UV4L camera streaming service is connected directly with client through WebRTC.
