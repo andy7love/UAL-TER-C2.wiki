@@ -4,7 +4,7 @@ States | Modules | Comm Input
 target.engines (fl,fr,bl,br) | Engines Controller | No
 target.steering (roll,pitch,yaw,throttle) | Steering Translation System | Direct Joystick
 target.attitude (roll,pitch,heading,throttle) | Stability Augmentation System | Attitude from Joystick
-target.movement (horizontalSpeed,heading,verticalSpeed) | Advanced Flight System | Arcade like Joystick
+target.movement (xSpeed,ySpeed,zSpeed,heading) | Advanced Flight System | Arcade like Joystick
 target.position (lattitude,longitude,altitude) | Navigation System | Map Waypoints
 
 ### Helper modules
