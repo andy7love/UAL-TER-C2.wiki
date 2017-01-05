@@ -12,7 +12,7 @@ Where **y** is up.
    * speed 
       * movement (xSpeed,ySpeed,zSpeed)
       * orientation (rollSpeed,pitchSpeed,yawSpeed)
-   * proximity
+   * proximity (bottom,left,right,top)
 * simulation (only for simulation mode, "real" values for compare with estimated values)
    * position (latitude,longitude,altitude)
    * orientation (roll,pitch,yaw)
