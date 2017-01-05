@@ -2,16 +2,16 @@
    * engines (fl,fr,bl,br)
    * steering (roll,pitch,yaw,throttle)
    * attitude (roll,pitch,heading,throttle)
-   * movement (horizontalSpeed,heading,verticalSpeed)
+   * movement (xSpeed,ySpeed,zSpeed)
    * position (lattitude,longitude,altitude)
 * current
+   * position (latitude,longitude,altitude)
    * orientation (roll,pitch,yaw)
-   * position (latitude,longitude)
-   * altitude
-   * speeds
+   * speed 
+      * movement (xSpeed,ySpeed,zSpeed)
       * orientation (rollSpeed,pitchSpeed,yawSpeed)
-      * horizontal
-      * vertical
-* simulation (only for simulation mode)
-   * position (x,y,z)
-   * orientation (x,y,z,w)
+   * proximity
+* simulation (only for simulation mode, "real" values for compare with estimated values)
+   * position (latitude,longitude,altitude)
+   * orientation (roll,pitch,yaw)
+   * initialPosition (latitude,longitude) // where to place the center of the scene.
