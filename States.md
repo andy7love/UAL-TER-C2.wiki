@@ -1,8 +1,10 @@
+Where **y** is up.
+
 * target
    * engines (fl,fr,bl,br)
    * steering (roll,pitch,yaw,throttle)
    * attitude (roll,pitch,heading,throttle)
-   * movement (xSpeed,ySpeed,zSpeed)
+   * movement (xSpeed,ySpeed,zSpeed,heading)
    * position (lattitude,longitude,altitude)
 * current
    * position (latitude,longitude,altitude)
