@@ -16,4 +16,4 @@ Where **y** is up.
 * simulation *(only for simulation mode, "real" values for compare with estimated values)*
    * position (latitude,longitude,altitude)
    * orientation (roll,pitch,yaw)
-   * initialPosition (latitude,longitude) *(where to place the center of the scene).*
+   * initialPosition (latitude,longitude,altitude) *(where to place the center of the scene).*
