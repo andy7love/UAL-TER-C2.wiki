@@ -5,7 +5,13 @@
    * movement (horizontalSpeed,heading,verticalSpeed)
    * position (lattitude,longitude,altitude)
 * current
-   * engines
-   * steering
-   * movement
-   * position
+   * orientation (roll,pitch,yaw)
+   * position (latitude,longitude)
+   * altitude
+   * speeds
+      * orientation (rollSpeed,pitchSpeed,yawSpeed)
+      * horizontal
+      * vertical
+* simulation (only for simulation mode)
+   * position (x,y,z)
+   * orientation (x,y,z,w)
