@@ -13,7 +13,7 @@ Where **y** is up.
       * movement (xSpeed,ySpeed,zSpeed)
       * orientation (rollSpeed,pitchSpeed,yawSpeed)
    * proximity (bottom,left,right,top)
-* simulation *(only for simulation mode, "real" values for compare with estimated values)*
+* simulation *(only for simulation mode, "real" values for compare with estimated measured values)*
    * position (latitude,longitude,altitude)
    * orientation (Quaternion)
    * initialPosition (latitude,longitude,altitude) *(where to place the center of the scene).*
