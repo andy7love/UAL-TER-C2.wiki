@@ -8,12 +8,12 @@ Where **y** is up.
    * position (lattitude,longitude,altitude)
 * current
    * position (latitude,longitude,altitude)
-   * orientation (roll,pitch,yaw)
+   * orientation (Quaternion)
    * speed 
       * movement (xSpeed,ySpeed,zSpeed)
       * orientation (rollSpeed,pitchSpeed,yawSpeed)
    * proximity (bottom,left,right,top)
 * simulation *(only for simulation mode, "real" values for compare with estimated values)*
    * position (latitude,longitude,altitude)
-   * orientation (roll,pitch,yaw)
+   * orientation (Quaternion)
    * initialPosition (latitude,longitude,altitude) *(where to place the center of the scene).*
